@@ -1,0 +1,10 @@
+name: ara6041
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Sport Planner — Map of courts, tracks and open-air gyms (ARA 6041, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6041:
+    main: src/main.cr
